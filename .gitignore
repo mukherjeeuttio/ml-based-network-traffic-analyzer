@@ -1,2 +1,4 @@
-**/data/
+# Ignore raw and processed data
 data/
+*.parquet
+*.csv
